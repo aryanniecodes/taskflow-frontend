@@ -1,0 +1,172 @@
+/* ROOT COLORS */
+:root {
+  --bg: #1a0f0f;
+  --card: #2a1a1a;
+  --text: #ffe4e6;
+  --accent: #fb7185;
+}
+
+/* BODY */
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background: linear-gradient(135deg, #1a0f0f, #3b1d1d);
+  color: var(--text);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: background 0.5s ease;
+}
+
+/* CONTAINER */
+.container {
+  width: 400px;
+  background: var(--card);
+  border-radius: 20px;
+  padding: 25px;
+  box-shadow: 0 20px 80px rgba(0,0,0,0.7);
+  transition: all 0.4s ease;
+}
+
+/* SHIFT EFFECT */
+.container.shift {
+  transform: translateY(40px);
+}
+
+/* HEADER */
+h1 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-weight: 500;
+  letter-spacing: 1px;
+}
+
+/* INPUT SECTION */
+.input-section {
+  display: flex;
+  gap: 10px;
+}
+
+/* INPUT */
+input {
+  flex: 1;
+  padding: 12px;
+  border-radius: 12px;
+  border: none;
+  outline: none;
+  background: #140a0a;
+  color: white;
+  font-size: 14px;
+}
+
+/* ADD BUTTON */
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 12px;
+  background: var(--accent);
+  color: white;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+button:hover {
+  transform: scale(1.05);
+}
+
+/* TASK LIST */
+ul {
+  padding: 0;
+  margin-top: 20px;
+}
+
+/* TASK ITEM */
+li {
+  list-style: none;
+  background: #140a0a;
+  padding: 14px;
+  margin-bottom: 10px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: grab;
+  transition: 0.2s;
+}
+
+li:hover {
+  transform: translateY(-2px);
+}
+
+li:active {
+  cursor: grabbing;
+  transform: scale(1.02);
+}
+
+/* TASK TEXT */
+.task-text {
+  flex: 1;
+  font-size: 14px;
+}
+
+/* COMPLETED */
+.completed {
+  text-decoration: line-through;
+  opacity: 0.5;
+}
+
+/* CHECKBOX RIGHT */
+.check {
+  width: 20px;
+  height: 20px;
+  border: 2px solid var(--accent);
+  border-radius: 6px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: 0.2s;
+}
+
+.check.done {
+  background: var(--accent);
+}
+
+.check.done::after {
+  content: "✔";
+  color: black;
+  font-size: 13px;
+}
+
+/* DRAGGING STATE */
+.dragging {
+  opacity: 0.4;
+}
+
+/* CLEAR BUTTON POSITION */
+.bottom-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 10px;
+}
+
+/* CLEAR BUTTON STYLE */
+.clear-btn {
+  background: transparent;
+  border: 1px solid rgba(255,255,255,0.2);
+  color: var(--text);
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.25s;
+  opacity: 0.7;
+}
+
+.clear-btn:hover {
+  background: var(--accent);
+  color: black;
+  opacity: 1;
+  transform: scale(1.05);
+}
