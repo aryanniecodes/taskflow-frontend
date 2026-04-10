@@ -1,4 +1,4 @@
-# FocusFlow UI
+# FocusFlow Ui
 
 Simple to-do list frontend built with HTML, CSS, and JavaScript.
 
